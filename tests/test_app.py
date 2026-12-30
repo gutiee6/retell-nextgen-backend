@@ -178,7 +178,7 @@ class RetellBackendTests(unittest.TestCase):
         self.assertIn("9488 West Flamingo Road", data["office_address"])
         self.assertIn("Suite 100", data["office_address"])
         self.assertIn("Dr. Forte", data["shared_office_note"])
-        self.assertEqual(data["office_phone"], "702-761-3742")
+        self.assertEqual(data["office_phone"], "702-350-2336")
         self.assertEqual(data["office_email"], "office@nevadabrainandspine.com")
 
     def test_outgoing_referrals_have_two_day_target(self):

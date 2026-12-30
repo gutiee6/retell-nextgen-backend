@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 PRACTICE = "Nevada Brain & Spine Care"
 OFFICE_ADDRESS = "9488 West Flamingo Road, Suite 100, Las Vegas, NV 89147"
 OFFICE_LOCATION_NOTE = "Shared with Dr. Forte's family practice; this receptionist represents Nevada Brain & Spine Care only."
-OFFICE_PHONE = "702-761-3742"
+OFFICE_PHONE = "702-350-2336"
 OFFICE_EMAIL = "office@nevadabrainandspine.com"
 SHORT_BOOKING_URL = "https://tinyurl.com/Dr-Nagy"  # Office-provided; redirect not independently verified.
 TIMEZONE = "America/Los_Angeles"
